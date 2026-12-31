@@ -50,10 +50,16 @@ variable "nodes" {
     memory_mb    = number
     disk_gb      = number
     datastore    = string
+    data_disk_gb = optional(number)
   }))
 }
 
 variable "schedule_on_control_planes" {
   type    = bool
   default = false
+}
+
+variable "talos_extensions" {
+  type    = list(string)
+  default = ["siderolabs/qemu-guest-agent"]
 }

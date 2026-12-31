@@ -22,6 +22,7 @@ module "cluster" {
   pod_subnets                = var.pod_subnets
   service_subnets            = var.service_subnets
   nodes                      = var.nodes
+  talos_extensions           = var.talos_extensions
   schedule_on_control_planes = var.schedule_on_control_planes
 }
 
